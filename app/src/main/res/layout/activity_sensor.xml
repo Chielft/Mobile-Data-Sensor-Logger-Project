@@ -47,7 +47,7 @@
 
     <Button
         android:id="@+id/btnSave"
-        style="@style/Widget.Material3.Button.Tonal"
+        style="@style/Widget.Material3.Button.TonalButton"
         android:layout_width="match_parent"
         android:layout_height="64dp"
         android:text="@string/btn_save"
