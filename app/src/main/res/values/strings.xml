@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Sensor Data Logger</string>
+    <string name="btn_members">Anggota Kelompok</string>
+    <string name="btn_sensor">Mulai Logging Sensor</string>
+    <string name="btn_history">Riwayat Data</string>
+    <string name="title_members">Anggota Kelompok</string>
+    <string name="title_sensor">Sensor Cahaya</string>
+    <string name="title_history">Riwayat Sensor</string>
+    <string name="label_light_intensity">Intensitas Cahaya</string>
+    <string name="btn_save">Simpan Data</string>
+    <string name="empty_history">Belum ada data sensor</string>
+</resources>
